@@ -85,6 +85,10 @@ Notes:
 
 Built to WCAG 2.2 AA as far as we know: every field has a visible label, errors are announced and linked to their fields, focus moves to the first problem, status messages use a live region, the badge preview has descriptive alt text, and colours meet contrast ratios on both the page and the badge. The page respects "reduce motion".
 
+## Contributions
+
+This repository is maintained by Nursing Citizen Development CIC. Changes to `main` need the owner's approval (see `.github/CODEOWNERS`). To suggest a correction or idea, please use our [feedback form](https://forms.cloud.microsoft/e/yzyL2maEfT) or email info@nursingcitizendevelopment.com instead of opening a pull request. To report a security problem, see `SECURITY.md`.
+
 ## Licence and branding
 
 © 2026 Nursing Citizen Development CIC, company no. 17324367. The Nursing Citizen Development name and logo are not licensed for other uses; people may share badges they make here on their own profiles. Montserrat is used under the SIL Open Font Licence.
