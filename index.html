@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Make your Nursing Citizen Developer badge | Nursing Citizen Development</title>
+<meta name="description" content="Make a free Nursing Citizen Developer badge to share on LinkedIn. Everything happens in your browser: nothing you type is stored or sent anywhere.">
+<link rel="canonical" href="https://badge.nursingcitizendevelopment.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Make your Nursing Citizen Developer badge">
+<meta property="og:description" content="A free community badge for nurses, nursing associates, students and support workers who question, use and help build AI safely.">
+<meta property="og:url" content="https://badge.nursingcitizendevelopment.com/">
+<meta property="og:image" content="https://badge.nursingcitizendevelopment.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#011b32">
+<link rel="icon" href="assets/ncd-mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Montserrat-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/badge.css">
+<script src="assets/badge.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="https://nursingcitizendevelopment.com/" class="brand" aria-label="Nursing Citizen Development main website"><img src="assets/ncd-logo-reversed.png" alt="Nursing Citizen Development" width="58" height="70"></a>
+    <nav aria-label="Main" class="badge-nav">
+      <a href="#make">Make your badge</a>
+      <a href="#about">About the badge</a>
+      <a href="#privacy">Privacy</a>
+      <a class="cta" href="https://nursingcitizendevelopment.com/">Main site</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero badge-hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Free community badge</p>
+        <h1>Become a <span>Nursing Citizen Developer</span></h1>
+        <p class="lead">A nurse citizen developer understands the technology in their practice well enough to question it, use it safely and help build it. If that is you, or who you are becoming, make your badge and share it.</p>
+        <p class="privacy-pill"><strong>Private by design.</strong> Your badge is made in this browser. Nothing you type is stored or sent anywhere, and this site uses no cookies or analytics.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="make" class="maker" aria-labelledby="make-h">
+    <div class="wrap">
+      <h2 id="make-h">Make your badge</h2>
+      <p class="intro">Fill in your details. The preview updates as you type. Fields marked <span aria-hidden="true">*</span><span class="sr">with an asterisk</span> are required.</p>
+
+      <div class="maker-grid">
+        <form id="badge-form" class="panel" novalidate>
+          <div class="field">
+            <label for="name">Your name <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="60" required aria-describedby="name-hint name-err">
+            <p class="hint" id="name-hint">As you would like it to appear, for example "Sam Okoro RN".</p>
+            <p class="err" id="name-err" hidden>Enter your name.</p>
+          </div>
+
+          <div class="field">
+            <label for="role">Your role <span aria-hidden="true">*</span></label>
+            <select id="role" name="role" required aria-describedby="role-err">
+              <option value="rn">Registered Nurse</option>
+              <option value="rna">Registered Nursing Associate</option>
+              <option value="sn">Student Nurse</option>
+              <option value="tna">Trainee Nursing Associate</option>
+              <option value="hcsw">Healthcare Support Worker</option>
+              <option value="edu">Nurse Educator</option>
+              <option value="lead">Nurse Leader</option>
+              <option value="other">Something else (type your own)</option>
+            </select>
+            <p class="err" id="role-err" hidden>Type your role.</p>
+          </div>
+
+          <div class="field" id="role-other-wrap" hidden>
+            <label for="role-other">Your role, in your words <span aria-hidden="true">*</span></label>
+            <input id="role-other" name="roleOther" type="text" maxlength="48" aria-describedby="role-err">
+          </div>
+
+          <div class="field">
+            <label for="field">Field of nursing <span class="opt">(optional)</span></label>
+            <select id="field" name="field">
+              <option value="">None or not applicable</option>
+              <option>Adult</option>
+              <option>Children's</option>
+              <option>Learning Disabilities</option>
+              <option>Mental Health</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="org">Organisation <span class="opt">(optional)</span></label>
+            <input id="org" name="org" type="text" autocomplete="organization" maxlength="60" aria-describedby="org-hint">
+            <p class="hint" id="org-hint">Only add this if you are happy to. Your badge does not mean your employer or university endorses it.</p>
+          </div>
+
+          <fieldset class="field">
+            <legend>Badge size</legend>
+            <div class="sizes">
+              <label class="size"><input type="radio" name="format" value="square" checked> <span><strong>Square post</strong> 1080 × 1080</span></label>
+              <label class="size"><input type="radio" name="format" value="landscape"> <span><strong>Landscape post</strong> 1200 × 627</span></label>
+              <label class="size"><input type="radio" name="format" value="banner"> <span><strong>Profile banner</strong> 1584 × 396</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field check">
+            <input id="agree" name="agree" type="checkbox" aria-describedby="agree-err">
+            <label for="agree">I understand this is a self-declared community badge. It is not a qualification, accreditation or endorsement by the NMC, the NHS, my employer or my university. <span aria-hidden="true">*</span></label>
+          </div>
+          <p class="err" id="agree-err" hidden>Tick the box to confirm before you download.</p>
+
+          <div class="actions">
+            <button type="button" class="btn btn-dark" id="dl-png">Download PNG</button>
+            <button type="button" class="btn btn-outline" id="dl-svg">Download SVG</button>
+          </div>
+          <p class="small hint">PNG works everywhere, including LinkedIn. SVG is a sharp vector copy for print.</p>
+        </form>
+
+        <div class="preview-col">
+          <figure class="preview">
+            <img id="preview" alt="Badge preview loading" width="1080" height="1080">
+            <figcaption class="small">Preview of your <span id="format-label">square post</span> badge.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="panel post" aria-labelledby="post-h">
+        <h3 id="post-h">Your LinkedIn post</h3>
+        <p class="small">Edit it as much as you like, then copy it into a new LinkedIn post and attach your badge image.</p>
+        <label for="post-text" class="sr">LinkedIn post text</label>
+        <textarea id="post-text" rows="15"></textarea>
+        <div class="actions">
+          <button type="button" class="btn btn-dark" id="copy-post">Copy post text</button>
+          <button type="button" class="btn btn-outline" id="reset-post">Rewrite from my details</button>
+          <a class="btn btn-outline" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">Open LinkedIn<span class="sr"> (opens in a new tab)</span></a>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">About the badge</h2>
+      <div class="about-grid">
+        <div>
+          <h3>What it means</h3>
+          <p>The badge celebrates nurses, nursing associates, students and support workers who are building their confidence with AI: questioning the tools they meet in practice, using them safely, and helping to build better ones.</p>
+          <p>It started with a thank-you. A mentee told us they now use AI regularly to help with their work and to build tools that support it. That is what a nursing citizen developer looks like.</p>
+        </div>
+        <div>
+          <h3>What it is not</h3>
+          <p>This is a <strong>self-declared community badge</strong>. Nobody checks or awards it. It is not a qualification, a credential, an accreditation or evidence of competence, and it is not endorsed by the Nursing and Midwifery Council, the NHS, or any employer or university.</p>
+          <p>Please do not present it as a formal qualification, including in revalidation or job applications.</p>
+        </div>
+        <div>
+          <h3>Using AI safely</h3>
+          <p>Follow your organisation's policies, never put patient-identifiable or confidential information into tools that are not approved for it, and check AI output before you rely on it. Our free <a href="https://handbook.nursingcitizendevelopment.com">Nursing Copilot Handbook</a> and <a href="https://practicedev.cloud">AI Nursing Toolkit</a> can help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-h">
+    <div class="wrap">
+      <h2 id="privacy-h">Privacy and accessibility</h2>
+      <div class="about-grid">
+        <div>
+          <h3>Your data stays with you</h3>
+          <p>The badge and post text are made by code running in your own browser. Your name, role, field and organisation are never stored, never sent to us or anyone else, and are gone when you close or refresh the page.</p>
+          <p>This site sets no cookies and uses no analytics or tracking. Its fonts and images are hosted on the site itself. Links to LinkedIn and our other sites take you to those sites, which have their own privacy notices.</p>
+        </div>
+        <div>
+          <h3>Accessibility</h3>
+          <p>We aim to meet WCAG 2.2 AA. You can use the form with a keyboard and screen reader, and the page respects your "reduce motion" setting. When you share your badge, add alt text in LinkedIn, for example: <q id="alt-suggest">Nursing Citizen Developer badge for your name.</q></p>
+          <p>Found a problem? Email <a href="mailto:info@nursingcitizendevelopment.com">info@nursingcitizendevelopment.com</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="assets/ncd-logo-reversed.png" alt="" width="90">
+      <div>
+        <p><strong>Nursing Citizen Development CIC</strong> is a not-for-profit community interest company registered in England and Wales, company no. 17324367.</p>
+        <p>The Nursing Citizen Development name and logo are not licensed for other uses. You may share the badge you make here on your own profiles. Educational community resource only: not clinical guidance.</p>
+        <p><a href="https://nursingcitizendevelopment.com/">nursingcitizendevelopment.com</a> · <a href="https://nursingcitizendevelopment.com/privacy.html">Main site privacy</a> · <a href="https://nursingcitizendevelopment.com/terms.html">Terms of use</a></p>
+        <p>© 2026 Nursing Citizen Development CIC.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
