@@ -35,7 +35,7 @@
 .field .size:has(input:checked) { border-color: var(--text-blue); background: #e6f1f9; outline: 1px solid var(--text-blue); }
 
 /* The label covers the whole box, so a click anywhere in it ticks the checkbox. */
-.check { position: relative; display: grid; grid-template-columns: auto 1fr; gap: var(--space-150); align-items: start; background: var(--mist); border-radius: var(--radius-small); padding: var(--space-200); margin-bottom: var(--space-100); }
+.check { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-150); align-items: start; background: var(--mist); border-radius: var(--radius-small); padding: var(--space-200); margin-bottom: var(--space-100); }
 .check input { position: relative; z-index: 1; width: var(--space-300); height: var(--space-300); margin: 0; accent-color: var(--text-blue); }
 .field.check label { font: var(--type-body-large-weight) var(--type-body-large-size)/var(--type-body-large-line) var(--font-body); letter-spacing: var(--type-body-large-tracking); margin: 0; color: var(--ink); cursor: pointer; }
 .check label::after { content: ""; position: absolute; inset: 0; }
@@ -53,14 +53,14 @@
 .post textarea { display: block; resize: vertical; }
 .status { min-height: var(--space-300); margin: var(--space-150) 0 0; font: var(--type-title-medium-weight) var(--type-title-medium-size)/var(--type-title-medium-line) var(--font-body); letter-spacing: var(--type-title-medium-tracking); color: var(--text-blue); }
 
-.about-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-400); }
-#privacy .about-grid { grid-template-columns: repeat(2, 1fr); }
+.about-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-400); }
+#privacy .about-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .about-grid > div > :last-child { margin-bottom: 0; }
 
 @media (max-width: 839px) {
-  .maker-grid { grid-template-columns: 1fr; }
+  .maker-grid { grid-template-columns: minmax(0, 1fr); }
   .preview-col { position: static; order: -1; }
-  .about-grid, #privacy .about-grid { grid-template-columns: 1fr; }
+  .about-grid, #privacy .about-grid { grid-template-columns: minmax(0, 1fr); }
   /* This site has no Menu button, so its links stay in the header. */
   .top nav.badge-nav { display: flex; position: static; flex-direction: row; align-items: center; padding: 0; background: none; border: 0; }
   .top nav.badge-nav a:not(.cta) { padding: 0 var(--space-75); }
