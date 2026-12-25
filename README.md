@@ -70,6 +70,7 @@ Plain HTML, CSS and JavaScript. No frameworks, no build step.
 | `assets/badge.js` | Builds the badge as SVG, converts it to PNG with a canvas, writes the post text |
 | `assets/badge.css` | Badge-site styles, layered on the main site's `site.css` |
 | `assets/site.css` | Copy of the main NCD site's stylesheet (brand colours, header, buttons, footer) |
+| `assets/tokens.css` | Shared design tokens (Material Design 3 sizes and spacing). Generated, so don't edit it. When any stylesheet changes, raise the `?v=` number on its link in `index.html` |
 | `assets/fonts/` | Self-hosted Schibsted Grotesk for the page and Montserrat for the badge artwork (both SIL Open Font Licence) |
 | `assets/ncd-mark.svg` | NCD mark, used in the badge and as the favicon |
 | `assets/og-image.png` | Link preview image (1200 × 627) |
